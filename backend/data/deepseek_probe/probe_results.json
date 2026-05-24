@@ -1,0 +1,580 @@
+{
+  "generated_at": "2026-05-24T04:17:32.307964+00:00",
+  "base_url": "https://www.packyapi.com/v1",
+  "tests": {
+    "chat_non_stream": {
+      "mode": "non_stream",
+      "model": "deepseek-v4-flash",
+      "request": {
+        "model": "deepseek-v4-flash",
+        "messages": [
+          {
+            "role": "user",
+            "content": "9.11 和 9.8 哪个更大？请简短回答。"
+          }
+        ],
+        "stream": false
+      },
+      "response_top_level_keys": [
+        "id",
+        "choices",
+        "created",
+        "model",
+        "object",
+        "service_tier",
+        "system_fingerprint",
+        "usage"
+      ],
+      "response_full": {
+        "id": "17daee70-df63-4628-b7e7-ce025ef7ec12",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "9.8 更大。",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "reasoning_content": "我们比较9.11和9.8。注意9.8可以写成9.80，而9.11小于9.80，所以9.8更大。答案：9.8更大。"
+            }
+          }
+        ],
+        "created": 1779596253,
+        "model": "deepseek-v4-flash",
+        "object": "chat.completion",
+        "service_tier": null,
+        "system_fingerprint": "fp_8b330d02d0_prod0820_fp8_kvcache_20260402",
+        "usage": {
+          "completion_tokens": 49,
+          "prompt_tokens": 21,
+          "total_tokens": 70,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 42,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 21
+        }
+      },
+      "message_keys": [
+        "content",
+        "refusal",
+        "role",
+        "annotations",
+        "audio",
+        "function_call",
+        "tool_calls",
+        "reasoning_content"
+      ],
+      "content": "9.8 更大。",
+      "reasoning_content": "我们比较9.11和9.8。注意9.8可以写成9.80，而9.11小于9.80，所以9.8更大。答案：9.8更大。",
+      "role": "assistant"
+    },
+    "chat_stream": {
+      "mode": "stream",
+      "model": "deepseek-v4-flash",
+      "request": {
+        "model": "deepseek-v4-flash",
+        "messages": [
+          {
+            "role": "user",
+            "content": "9.11 和 9.8 哪个更大？请简短回答。"
+          }
+        ],
+        "stream": true
+      },
+      "chunks_collected": 30,
+      "chunk_top_level_keys": [
+        "choices",
+        "created",
+        "id",
+        "model",
+        "object",
+        "service_tier",
+        "system_fingerprint",
+        "usage"
+      ],
+      "delta_keys_seen": [
+        "content",
+        "function_call",
+        "reasoning_content",
+        "refusal",
+        "role",
+        "tool_calls"
+      ],
+      "first_chunk": {
+        "id": "42ad48ea-6328-424b-9e53-b1cbbfb73e28",
+        "choices": [
+          {
+            "delta": {
+              "content": null,
+              "function_call": null,
+              "refusal": null,
+              "role": "assistant",
+              "tool_calls": null,
+              "reasoning_content": ""
+            },
+            "finish_reason": null,
+            "index": 0,
+            "logprobs": null
+          }
+        ],
+        "created": 1779596254,
+        "model": "deepseek-v4-flash",
+        "object": "chat.completion.chunk",
+        "service_tier": null,
+        "system_fingerprint": "fp_8b330d02d0_prod0820_fp8_kvcache_20260402",
+        "usage": null
+      },
+      "sample_chunks": [
+        {
+          "id": "42ad48ea-6328-424b-9e53-b1cbbfb73e28",
+          "choices": [
+            {
+              "delta": {
+                "content": null,
+                "function_call": null,
+                "refusal": null,
+                "role": "assistant",
+                "tool_calls": null,
+                "reasoning_content": ""
+              },
+              "finish_reason": null,
+              "index": 0,
+              "logprobs": null
+            }
+          ],
+          "created": 1779596254,
+          "model": "deepseek-v4-flash",
+          "object": "chat.completion.chunk",
+          "service_tier": null,
+          "system_fingerprint": "fp_8b330d02d0_prod0820_fp8_kvcache_20260402",
+          "usage": null
+        },
+        {
+          "id": "42ad48ea-6328-424b-9e53-b1cbbfb73e28",
+          "choices": [
+            {
+              "delta": {
+                "content": null,
+                "function_call": null,
+                "refusal": null,
+                "role": null,
+                "tool_calls": null,
+                "reasoning_content": "我们"
+              },
+              "finish_reason": null,
+              "index": 0,
+              "logprobs": null
+            }
+          ],
+          "created": 1779596254,
+          "model": "deepseek-v4-flash",
+          "object": "chat.completion.chunk",
+          "service_tier": null,
+          "system_fingerprint": "fp_8b330d02d0_prod0820_fp8_kvcache_20260402",
+          "usage": null
+        },
+        {
+          "id": "42ad48ea-6328-424b-9e53-b1cbbfb73e28",
+          "choices": [
+            {
+              "delta": {
+                "content": null,
+                "function_call": null,
+                "refusal": null,
+                "role": null,
+                "tool_calls": null,
+                "reasoning_content": "被"
+              },
+              "finish_reason": null,
+              "index": 0,
+              "logprobs": null
+            }
+          ],
+          "created": 1779596254,
+          "model": "deepseek-v4-flash",
+          "object": "chat.completion.chunk",
+          "service_tier": null,
+          "system_fingerprint": "fp_8b330d02d0_prod0820_fp8_kvcache_20260402",
+          "usage": null
+        },
+        {
+          "id": "42ad48ea-6328-424b-9e53-b1cbbfb73e28",
+          "choices": [
+            {
+              "delta": {
+                "content": null,
+                "function_call": null,
+                "refusal": null,
+                "role": null,
+                "tool_calls": null,
+                "reasoning_content": "问到"
+              },
+              "finish_reason": null,
+              "index": 0,
+              "logprobs": null
+            }
+          ],
+          "created": 1779596254,
+          "model": "deepseek-v4-flash",
+          "object": "chat.completion.chunk",
+          "service_tier": null,
+          "system_fingerprint": "fp_8b330d02d0_prod0820_fp8_kvcache_20260402",
+          "usage": null
+        },
+        {
+          "id": "42ad48ea-6328-424b-9e53-b1cbbfb73e28",
+          "choices": [
+            {
+              "delta": {
+                "content": null,
+                "function_call": null,
+                "refusal": null,
+                "role": null,
+                "tool_calls": null,
+                "reasoning_content": "：\""
+              },
+              "finish_reason": null,
+              "index": 0,
+              "logprobs": null
+            }
+          ],
+          "created": 1779596254,
+          "model": "deepseek-v4-flash",
+          "object": "chat.completion.chunk",
+          "service_tier": null,
+          "system_fingerprint": "fp_8b330d02d0_prod0820_fp8_kvcache_20260402",
+          "usage": null
+        }
+      ],
+      "last_chunk": {
+        "id": "42ad48ea-6328-424b-9e53-b1cbbfb73e28",
+        "choices": [
+          {
+            "delta": {
+              "content": null,
+              "function_call": null,
+              "refusal": null,
+              "role": null,
+              "tool_calls": null,
+              "reasoning_content": "。"
+            },
+            "finish_reason": null,
+            "index": 0,
+            "logprobs": null
+          }
+        ],
+        "created": 1779596254,
+        "model": "deepseek-v4-flash",
+        "object": "chat.completion.chunk",
+        "service_tier": null,
+        "system_fingerprint": "fp_8b330d02d0_prod0820_fp8_kvcache_20260402",
+        "usage": null
+      },
+      "aggregated_reasoning_content": "我们被问到：\"9.11 和 9.8 哪个更大？请简短回答。\" 这个问题很简单，但需要小心。",
+      "aggregated_content": null,
+      "stream_phase_order": [
+        "reasoning"
+      ]
+    },
+    "reasoner_non_stream": {
+      "mode": "non_stream",
+      "model": "deepseek-v4-pro",
+      "request": {
+        "model": "deepseek-v4-pro",
+        "messages": [
+          {
+            "role": "user",
+            "content": "9.11 和 9.8 哪个更大？请简短回答。"
+          }
+        ],
+        "stream": false
+      },
+      "response_top_level_keys": [
+        "id",
+        "choices",
+        "created",
+        "model",
+        "object",
+        "service_tier",
+        "system_fingerprint",
+        "usage"
+      ],
+      "response_full": {
+        "id": "e15f42c7-92d6-4702-a0a0-83b9dfc3521d",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "9.8 更大。",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null,
+              "reasoning_content": "我们被要求简短回答。问题：\"9.11 和 9.8 哪个更大？\" 这是比较两个数字：9.11 和 9.8。显然 9.11 是 9 又 11/100，9.8 是 9 又 8/10 = 9.80。所以 9.11 < 9.8。但注意，有些人可能误以为是日期或版本号，但问题写的是数字。所以回答：9.8 更大。要简短。"
+            }
+          }
+        ],
+        "created": 1779596255,
+        "model": "deepseek-v4-pro",
+        "object": "chat.completion",
+        "service_tier": null,
+        "system_fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+        "usage": {
+          "completion_tokens": 121,
+          "prompt_tokens": 21,
+          "total_tokens": 142,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 114,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": null,
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 21
+        }
+      },
+      "message_keys": [
+        "content",
+        "refusal",
+        "role",
+        "annotations",
+        "audio",
+        "function_call",
+        "tool_calls",
+        "reasoning_content"
+      ],
+      "content": "9.8 更大。",
+      "reasoning_content": "我们被要求简短回答。问题：\"9.11 和 9.8 哪个更大？\" 这是比较两个数字：9.11 和 9.8。显然 9.11 是 9 又 11/100，9.8 是 9 又 8/10 = 9.80。所以 9.11 < 9.8。但注意，有些人可能误以为是日期或版本号，但问题写的是数字。所以回答：9.8 更大。要简短。",
+      "role": "assistant"
+    },
+    "reasoner_stream": {
+      "mode": "stream",
+      "model": "deepseek-v4-pro",
+      "request": {
+        "model": "deepseek-v4-pro",
+        "messages": [
+          {
+            "role": "user",
+            "content": "9.11 和 9.8 哪个更大？请简短回答。"
+          }
+        ],
+        "stream": true
+      },
+      "chunks_collected": 30,
+      "chunk_top_level_keys": [
+        "choices",
+        "created",
+        "id",
+        "model",
+        "object",
+        "service_tier",
+        "system_fingerprint",
+        "usage"
+      ],
+      "delta_keys_seen": [
+        "content",
+        "function_call",
+        "reasoning_content",
+        "refusal",
+        "role",
+        "tool_calls"
+      ],
+      "first_chunk": {
+        "id": "34beeb2e-f9cd-4f41-8803-ddde60f00368",
+        "choices": [
+          {
+            "delta": {
+              "content": null,
+              "function_call": null,
+              "refusal": null,
+              "role": "assistant",
+              "tool_calls": null,
+              "reasoning_content": ""
+            },
+            "finish_reason": null,
+            "index": 0,
+            "logprobs": null
+          }
+        ],
+        "created": 1779596259,
+        "model": "deepseek-v4-pro",
+        "object": "chat.completion.chunk",
+        "service_tier": null,
+        "system_fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+        "usage": null
+      },
+      "sample_chunks": [
+        {
+          "id": "34beeb2e-f9cd-4f41-8803-ddde60f00368",
+          "choices": [
+            {
+              "delta": {
+                "content": null,
+                "function_call": null,
+                "refusal": null,
+                "role": "assistant",
+                "tool_calls": null,
+                "reasoning_content": ""
+              },
+              "finish_reason": null,
+              "index": 0,
+              "logprobs": null
+            }
+          ],
+          "created": 1779596259,
+          "model": "deepseek-v4-pro",
+          "object": "chat.completion.chunk",
+          "service_tier": null,
+          "system_fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+          "usage": null
+        },
+        {
+          "id": "34beeb2e-f9cd-4f41-8803-ddde60f00368",
+          "choices": [
+            {
+              "delta": {
+                "content": null,
+                "function_call": null,
+                "refusal": null,
+                "role": null,
+                "tool_calls": null,
+                "reasoning_content": "我们"
+              },
+              "finish_reason": null,
+              "index": 0,
+              "logprobs": null
+            }
+          ],
+          "created": 1779596259,
+          "model": "deepseek-v4-pro",
+          "object": "chat.completion.chunk",
+          "service_tier": null,
+          "system_fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+          "usage": null
+        },
+        {
+          "id": "34beeb2e-f9cd-4f41-8803-ddde60f00368",
+          "choices": [
+            {
+              "delta": {
+                "content": null,
+                "function_call": null,
+                "refusal": null,
+                "role": null,
+                "tool_calls": null,
+                "reasoning_content": "被"
+              },
+              "finish_reason": null,
+              "index": 0,
+              "logprobs": null
+            }
+          ],
+          "created": 1779596259,
+          "model": "deepseek-v4-pro",
+          "object": "chat.completion.chunk",
+          "service_tier": null,
+          "system_fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+          "usage": null
+        },
+        {
+          "id": "34beeb2e-f9cd-4f41-8803-ddde60f00368",
+          "choices": [
+            {
+              "delta": {
+                "content": null,
+                "function_call": null,
+                "refusal": null,
+                "role": null,
+                "tool_calls": null,
+                "reasoning_content": "要求"
+              },
+              "finish_reason": null,
+              "index": 0,
+              "logprobs": null
+            }
+          ],
+          "created": 1779596259,
+          "model": "deepseek-v4-pro",
+          "object": "chat.completion.chunk",
+          "service_tier": null,
+          "system_fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+          "usage": null
+        },
+        {
+          "id": "34beeb2e-f9cd-4f41-8803-ddde60f00368",
+          "choices": [
+            {
+              "delta": {
+                "content": null,
+                "function_call": null,
+                "refusal": null,
+                "role": null,
+                "tool_calls": null,
+                "reasoning_content": "简短"
+              },
+              "finish_reason": null,
+              "index": 0,
+              "logprobs": null
+            }
+          ],
+          "created": 1779596259,
+          "model": "deepseek-v4-pro",
+          "object": "chat.completion.chunk",
+          "service_tier": null,
+          "system_fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+          "usage": null
+        }
+      ],
+      "last_chunk": {
+        "id": "34beeb2e-f9cd-4f41-8803-ddde60f00368",
+        "choices": [
+          {
+            "delta": {
+              "content": null,
+              "function_call": null,
+              "refusal": null,
+              "role": null,
+              "tool_calls": null,
+              "reasoning_content": " >"
+            },
+            "finish_reason": null,
+            "index": 0,
+            "logprobs": null
+          }
+        ],
+        "created": 1779596259,
+        "model": "deepseek-v4-pro",
+        "object": "chat.completion.chunk",
+        "service_tier": null,
+        "system_fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+        "usage": null
+      },
+      "aggregated_reasoning_content": "我们被要求简短回答，只需要给出答案。9.11 和 9.8 比较大小，显然 9.11 >",
+      "aggregated_content": null,
+      "stream_phase_order": [
+        "reasoning"
+      ]
+    }
+  }
+}
